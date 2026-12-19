@@ -1,0 +1,83 @@
+export const soundscapes = [
+  {
+    id: 'quiet-orbit',
+    title: 'Quiet Orbit',
+    presetId: 'orbit',
+    category: 'Ambient',
+    mood: 'Unwind',
+    description: 'Soft, weightless tones for letting the day go.',
+    artwork: 'orbit',
+  },
+  {
+    id: 'blue-hour',
+    title: 'Blue Hour',
+    presetId: 'deep-space',
+    category: 'Piano',
+    mood: 'Focus',
+    description: 'A few piano notes beneath a wide open sky.',
+    artwork: 'blue-hour',
+  },
+  {
+    id: 'afterglow',
+    title: 'Afterglow',
+    presetId: 'nebula',
+    category: 'Field recordings',
+    mood: 'Restore',
+    description: 'Warm evening air, distant birds, and fading light.',
+    artwork: 'afterglow',
+  },
+  {
+    id: 'deep-current',
+    title: 'Deep Current',
+    presetId: 'event-horizon',
+    category: 'Nature',
+    mood: 'Sleep',
+    description: 'Slow-moving water beneath a quiet moon.',
+    artwork: 'deep-current',
+  },
+  {
+    id: 'lunar-tides',
+    title: 'Lunar Tides',
+    presetId: 'orbit',
+    category: 'Ambient',
+    mood: 'Sleep',
+    description: 'Low, gentle waves drifting in and out of reach.',
+    artwork: 'lunar-tides',
+  },
+  {
+    id: 'first-light',
+    title: 'First Light',
+    presetId: 'supernova',
+    category: 'Piano',
+    mood: 'Restore',
+    description: 'A patient melody for beginning again.',
+    artwork: 'first-light',
+  },
+  {
+    id: 'soft-focus',
+    title: 'Soft Focus',
+    presetId: 'deep-space',
+    category: 'Ambient',
+    mood: 'Focus',
+    description: 'A steady, unobtrusive space to think.',
+    artwork: 'soft-focus',
+  },
+  {
+    id: 'night-garden',
+    title: 'Night Garden',
+    presetId: 'nebula',
+    category: 'Field recordings',
+    mood: 'Unwind',
+    description: 'Crickets and leaves settling into the dark.',
+    artwork: 'night-garden',
+  },
+]
+
+export const moods = [
+  { name: 'Unwind', note: 'Let the noise fall away', artwork: 'mood-unwind' },
+  { name: 'Focus', note: 'Make room for a thought', artwork: 'mood-focus' },
+  { name: 'Sleep', note: 'Drift into a softer night', artwork: 'mood-sleep' },
+  { name: 'Restore', note: 'Find your way back to still', artwork: 'mood-restore' },
+]
+
+export const recentlyPlayedIds = ['blue-hour', 'quiet-orbit', 'deep-current']
